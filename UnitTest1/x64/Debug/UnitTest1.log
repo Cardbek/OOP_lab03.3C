@@ -1,0 +1,10 @@
+﻿  pch.cpp
+  UnitTest1.cpp
+D:\Coding\OOP\lsb3.3C\lsb3.3C\CharLine.cpp(9,25): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lsb3.3C\lsb3.3C\CharLine.cpp(34,19): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+     Creating library D:\Coding\OOP\lsb3.3C\x64\Debug\UnitTest1.lib and object D:\Coding\OOP\lsb3.3C\x64\Debug\UnitTest1.exp
+  UnitTest1.vcxproj -> D:\Coding\OOP\lsb3.3C\x64\Debug\UnitTest1.dll
